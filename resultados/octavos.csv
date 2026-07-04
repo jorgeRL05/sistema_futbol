@@ -1,0 +1,9 @@
+id,local,visitante,fecha,ciudad,elo_local,elo_visitante,ajuste_mercado_local,ajuste_mercado_visitante,localia,malus_calor_local,malus_calor_visitante,malus_altitud_local,malus_altitud_visitante,dif_fuerza_efectiva,factor_ritmo,xg_local,xg_visitante,p_gana_90,p_empate_90,p_pierde_90,p_avanza_local,p_avanza_visitante
+O1,Canada,Marruecos,2026-07-04,Houston,1820.0,1930.0,12.0,1.6,0.0,0.0,0.0,0.0,0.0,-99.6,1.0,1.071,1.64,0.2359,0.2689,0.4951,0.3515,0.6485
+O2,Paraguay,Francia,2026-07-04,Filadelfia,1840.0,2075.0,-31.0,13.5,0.0,4.5,18.0,0.0,0.0,-266.0,0.928,0.696,2.171,0.0949,0.1846,0.7205,0.1623,0.8377
+O3,Brasil,Noruega,2026-07-05,Nueva York,2040.0,1960.0,4.3,2.3,0.0,3.5,22.8,0.0,0.0,101.2,0.944,1.553,1.007,0.4951,0.2689,0.2359,0.6447,0.3553
+O4,Mexico,Inglaterra,2026-07-05,Ciudad de Mexico,1870.0,2060.0,-3.0,19.4,80.0,0.0,0.0,0.0,58.2,-74.2,1.0,1.131,1.553,0.264,0.2762,0.4598,0.3875,0.6125
+O5,Portugal,Espana,2026-07-06,Dallas,2035.0,2210.0,8.0,-40.3,0.0,0.0,0.0,0.0,0.0,-126.6,1.0,1.011,1.737,0.2095,0.2598,0.5306,0.3167,0.6833
+O6,EEUU,Belgica,2026-07-06,Seattle,1800.0,1935.0,28.0,7.1,80.0,0.0,0.0,0.0,0.0,-34.1,1.0,1.232,1.425,0.3122,0.2837,0.4041,0.447,0.553
+O7,Argentina,Egipto,2026-07-07,Atlanta,2175.0,1760.0,-42.1,21.7,0.0,0.0,0.0,0.0,0.0,351.1,1.0,2.807,0.625,0.8166,0.1314,0.052,0.9118,0.0882
+O8,Suiza,Colombia,2026-07-07,Vancouver,1860.0,1950.0,10.0,-11.5,0.0,0.0,0.0,0.0,0.0,-68.5,1.0,1.144,1.534,0.2698,0.2774,0.4527,0.3949,0.6051

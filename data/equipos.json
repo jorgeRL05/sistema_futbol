@@ -1,0 +1,21 @@
+{
+  "_comentario": "Ratings Elo estilo eloratings.net a inicio de octavos (jul-2026). valor_mercado en millones EUR (Transfermarkt, jun-2026, aproximado). adapt_calor y adapt_altitud en [0,1]: 1 = totalmente habituado (jugadores que compiten con frecuencia en calor / altura), 0 = nada habituado. Edita libremente con datos mas frescos.",
+  "equipos": {
+    "Espana":      { "elo": 2210, "confederacion": "UEFA",     "anfitrion": false, "valor_mercado": 1050, "adapt_calor": 0.70, "adapt_altitud": 0.30 },
+    "Argentina":   { "elo": 2175, "confederacion": "CONMEBOL", "anfitrion": false, "valor_mercado": 780,  "adapt_calor": 0.80, "adapt_altitud": 0.60 },
+    "Francia":     { "elo": 2075, "confederacion": "UEFA",     "anfitrion": false, "valor_mercado": 1450, "adapt_calor": 0.60, "adapt_altitud": 0.25 },
+    "Inglaterra":  { "elo": 2060, "confederacion": "UEFA",     "anfitrion": false, "valor_mercado": 1500, "adapt_calor": 0.50, "adapt_altitud": 0.20 },
+    "Brasil":      { "elo": 2040, "confederacion": "CONMEBOL", "anfitrion": false, "valor_mercado": 900,  "adapt_calor": 0.90, "adapt_altitud": 0.55 },
+    "Portugal":    { "elo": 2035, "confederacion": "UEFA",     "anfitrion": false, "valor_mercado": 950,  "adapt_calor": 0.70, "adapt_altitud": 0.25 },
+    "Noruega":     { "elo": 1960, "confederacion": "UEFA",     "anfitrion": false, "valor_mercado": 480,  "adapt_calor": 0.35, "adapt_altitud": 0.20 },
+    "Colombia":    { "elo": 1950, "confederacion": "CONMEBOL", "anfitrion": false, "valor_mercado": 320,  "adapt_calor": 0.90, "adapt_altitud": 0.90 },
+    "Belgica":     { "elo": 1935, "confederacion": "UEFA",     "anfitrion": false, "valor_mercado": 450,  "adapt_calor": 0.50, "adapt_altitud": 0.20 },
+    "Marruecos":   { "elo": 1930, "confederacion": "CAF",      "anfitrion": false, "valor_mercado": 380,  "adapt_calor": 0.90, "adapt_altitud": 0.40 },
+    "Mexico":      { "elo": 1870, "confederacion": "CONCACAF", "anfitrion": true,  "pais": "MX", "valor_mercado": 220, "adapt_calor": 0.90, "adapt_altitud": 1.00 },
+    "Suiza":       { "elo": 1860, "confederacion": "UEFA",     "anfitrion": false, "valor_mercado": 280,  "adapt_calor": 0.50, "adapt_altitud": 0.45 },
+    "Paraguay":    { "elo": 1840, "confederacion": "CONMEBOL", "anfitrion": false, "valor_mercado": 90,   "adapt_calor": 0.90, "adapt_altitud": 0.70 },
+    "Canada":      { "elo": 1820, "confederacion": "CONCACAF", "anfitrion": true,  "pais": "CA", "valor_mercado": 220, "adapt_calor": 0.50, "adapt_altitud": 0.30 },
+    "EEUU":        { "elo": 1800, "confederacion": "CONCACAF", "anfitrion": true,  "pais": "US", "valor_mercado": 280, "adapt_calor": 0.80, "adapt_altitud": 0.50 },
+    "Egipto":      { "elo": 1760, "confederacion": "CAF",      "anfitrion": false, "valor_mercado": 180,  "adapt_calor": 1.00, "adapt_altitud": 0.40 }
+  }
+}

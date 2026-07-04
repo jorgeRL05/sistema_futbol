@@ -1,0 +1,40 @@
+{
+  "_comentario": "Cuadro real de octavos del Mundial 2026 (FIFA via prensa, 3-jul-2026). Lado izquierdo: O1, O2, O5, O6 (Francia, Espana, Portugal...). Lado derecho: O3, O4, O7, O8 (Brasil, Inglaterra, Argentina, Colombia...). 'clima': sensacion_c = temperatura de sensacion prevista a la hora del partido (climatologia de julio); techo = estadio cubierto/climatizado (anula el calor); altitud_m = altitud de la sede. Las sedes de cuartos son las oficiales (Boston, LA, Kansas City, Miami); su asignacion exacta a cada cruce es editable.",
+  "octavos": [
+    { "id": "O1", "local": "Canada",    "visitante": "Marruecos", "sede_pais": "US", "fecha": "2026-07-04", "ciudad": "Houston",
+      "clima": { "sensacion_c": 24, "altitud_m": 15,   "techo": true  } },
+    { "id": "O2", "local": "Paraguay",  "visitante": "Francia",   "sede_pais": "US", "fecha": "2026-07-04", "ciudad": "Filadelfia",
+      "clima": { "sensacion_c": 33, "altitud_m": 12,   "techo": false } },
+    { "id": "O3", "local": "Brasil",    "visitante": "Noruega",   "sede_pais": "US", "fecha": "2026-07-05", "ciudad": "Nueva York",
+      "clima": { "sensacion_c": 31, "altitud_m": 3,    "techo": false } },
+    { "id": "O4", "local": "Mexico",    "visitante": "Inglaterra","sede_pais": "MX", "fecha": "2026-07-05", "ciudad": "Ciudad de Mexico",
+      "clima": { "sensacion_c": 23, "altitud_m": 2240, "techo": false } },
+    { "id": "O5", "local": "Portugal",  "visitante": "Espana",    "sede_pais": "US", "fecha": "2026-07-06", "ciudad": "Dallas",
+      "clima": { "sensacion_c": 24, "altitud_m": 180,  "techo": true  } },
+    { "id": "O6", "local": "EEUU",      "visitante": "Belgica",   "sede_pais": "US", "fecha": "2026-07-06", "ciudad": "Seattle",
+      "clima": { "sensacion_c": 23, "altitud_m": 5,    "techo": false } },
+    { "id": "O7", "local": "Argentina", "visitante": "Egipto",    "sede_pais": "US", "fecha": "2026-07-07", "ciudad": "Atlanta",
+      "clima": { "sensacion_c": 24, "altitud_m": 300,  "techo": true  } },
+    { "id": "O8", "local": "Suiza",     "visitante": "Colombia",  "sede_pais": "CA", "fecha": "2026-07-07", "ciudad": "Vancouver",
+      "clima": { "sensacion_c": 22, "altitud_m": 10,   "techo": true  } }
+  ],
+  "cuartos": [
+    { "id": "C1", "local": "ganador:O2", "visitante": "ganador:O1", "sede_pais": "US", "ciudad": "Boston",
+      "clima": { "sensacion_c": 30, "altitud_m": 10,  "techo": false } },
+    { "id": "C2", "local": "ganador:O5", "visitante": "ganador:O6", "sede_pais": "US", "ciudad": "Los Angeles",
+      "clima": { "sensacion_c": 27, "altitud_m": 30,  "techo": false } },
+    { "id": "C3", "local": "ganador:O3", "visitante": "ganador:O4", "sede_pais": "US", "ciudad": "Kansas City",
+      "clima": { "sensacion_c": 33, "altitud_m": 270, "techo": false } },
+    { "id": "C4", "local": "ganador:O7", "visitante": "ganador:O8", "sede_pais": "US", "ciudad": "Miami",
+      "clima": { "sensacion_c": 34, "altitud_m": 2,   "techo": false } }
+  ],
+  "semifinales": [
+    { "id": "S1", "local": "ganador:C1", "visitante": "ganador:C2", "sede_pais": "US", "ciudad": "Dallas",
+      "clima": { "sensacion_c": 24, "altitud_m": 180, "techo": true } },
+    { "id": "S2", "local": "ganador:C3", "visitante": "ganador:C4", "sede_pais": "US", "ciudad": "Atlanta",
+      "clima": { "sensacion_c": 24, "altitud_m": 300, "techo": true } }
+  ],
+  "final": { "id": "F", "local": "ganador:S1", "visitante": "ganador:S2", "sede_pais": "US",
+             "ciudad": "East Rutherford (MetLife)", "fecha": "2026-07-19",
+             "clima": { "sensacion_c": 31, "altitud_m": 3, "techo": false } }
+}
